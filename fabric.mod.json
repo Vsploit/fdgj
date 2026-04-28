@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "chatreactor",
+  "version": "1.0.0",
+  "name": "ChatReactor",
+  "description": "Auto-responds to chat mini-game prompts (e.g. 'Type the word X') using OpenAI.",
+  "authors": ["You"],
+  "contact": {},
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "com.chatreactor.ChatReactorMod"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.15.0",
+    "fabric-api": "*",
+    "minecraft": "~1.21.8",
+    "java": ">=21"
+  }
+}
